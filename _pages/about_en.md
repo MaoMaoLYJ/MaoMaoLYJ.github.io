@@ -25,21 +25,15 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 # 📝 Research Outputs
 
 ### Publications
-- **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
-  *2027 International Conference on Learning Representations (**ICLR**, CCF-A CORE A\*), under review*, First Author, 2026.09<br>
-  **Abstract:** To address role dominance and same-role gradient amplification during reinforcement learning post-training of multi-agent LLM systems, this work proposes ASPECT. It constructs shared, frozen low-rank LoRA bases through task calibration and singular value decomposition, and assigns an independent core matrix to each agent to isolate gradient updates in a parameter-efficient manner. Experiments across models and workflows on mathematics and coding tasks show that ASPECT achieves higher task accuracy with less than 10% of the trainable parameters required by conventional LoRA allocation.
 
-- **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>
-  *2027 International Conference on Acoustics, Speech, and Signal Processing (**ICASSP**, CCF-B CORE B), under review*, First Author, 2026.09<br>
-  **Abstract:** To address ASR error propagation and latency in conventional speech retrieval, this work proposes DUPAR, a dual-path conversational retrieval framework. An audio encoder aligned with text embeddings directly retrieves evidence from a cross-turn cache, with full-corpus retrieval combining audio and transcribed text as a fallback. The cache is updated through graph-based expansion to neighboring nodes of the previous turn's retrieval results. Experiments show that the audio encoder achieves retrieval accuracy close to text-based retrieval, provides approximately 3.75 times query-side speedup over an ASR-cascaded retrieval pipeline, and is more robust to synthetic noise and variations in speaking style.<br>
-  [Paper](https://arxiv.org/abs/2609.18042)
+#### Accepted / Published
 
 - **From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL**<br>
-  *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*), under review*, Co-first Author (second-listed), 2026.06<br>
+  *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*), accepted*, Co-first Author, 2026.06<br>
   **Abstract:** To improve inefficient exploration and long-horizon decision-making in reinforcement learning, this work proposes Temporal Skill Reuse. The method mines high-value temporal segments from historical trajectories as macro-action skills and reuses them during training through state matching, guiding policies toward high-reward behavior patterns. Experiments on multi-agent SMAC and single-agent Atari environments show improved exploration efficiency, faster convergence, and stronger performance.
 
 - **QLLM: Do We Really Need a Mixing Network for Credit Assignment in Multi-Agent Reinforcement Learning.**<br>
-  *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*), under review*, First Author, 2026.03<br>
+  *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*), accepted*, First Author, 2026.03<br>
   **Abstract:** To reduce the training burden and limited interpretability of traditional mixing networks in multi-agent reinforcement learning, this work proposes QLLM. It uses an encoder-evaluator LLM architecture to generate nonlinear, training-free credit assignment functions (TFCAF) in a zero-shot manner, directly replacing the credit assignment network in value decomposition algorithms. Experiments on SMAC and GRF show that QLLM reduces learnable parameters, accelerates convergence, improves performance, and provides strong algorithmic compatibility and semantic interpretability.<br>
   [Paper](https://arxiv.org/abs/2504.12961)
 
@@ -58,6 +52,22 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
   **Abstract:** This paper studies block-structured modeling for nonlinear-input MIMO industrial systems and proposes a maximum-likelihood parameter identification algorithm with an adaptive forgetting factor. The method decouples nonlinear static parameters and dynamic parameters to support system modeling.<br>
   [Paper](https://ieeexplore.ieee.org/document/10450725)
 
+#### Under Review
+
+- **Do We Still Need Reinforcement Learning When We Can Read the World Model?**<br>
+  *Under review*, Co-first Author, 2026.11<br>
+  **Abstract:** This work explores direct policy synthesis from readable world models to reduce the interaction demands of reinforcement learning. LLM-based coding agents inspect environment source code, turn environmental knowledge into executable decision rules, and refine policies with online feedback or offline data without task-specific RL training. Across decision-making benchmarks, the synthesized policies match or surpass conventional RL methods with less experience while providing interpretable decision rules.<br>
+  [Arxiv](https://arxiv.org/abs/2611.34656)
+
+- **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
+  *2027 International Conference on Learning Representations (**ICLR**, CCF-A CORE A\*), under review*, First Author, 2026.09<br>
+  **Abstract:** To address role dominance and same-role gradient amplification during reinforcement learning post-training of multi-agent LLM systems, this work proposes ASPECT. It constructs shared, frozen low-rank LoRA bases through task calibration and singular value decomposition, and assigns an independent core matrix to each agent to isolate gradient updates in a parameter-efficient manner. Experiments across models and workflows on mathematics and coding tasks show that ASPECT achieves higher task accuracy with less than 10% of the trainable parameters required by conventional LoRA allocation.
+
+- **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>
+  *2027 International Conference on Acoustics, Speech, and Signal Processing (**ICASSP**, CCF-B CORE B), under review*, First Author, 2026.09<br>
+  **Abstract:** To address ASR error propagation and latency in conventional speech retrieval, this work proposes DUPAR, a dual-path conversational retrieval framework. An audio encoder aligned with text embeddings directly retrieves evidence from a cross-turn cache, with full-corpus retrieval combining audio and transcribed text as a fallback. The cache is updated through graph-based expansion to neighboring nodes of the previous turn's retrieval results. Experiments show that the audio encoder achieves retrieval accuracy close to text-based retrieval, provides approximately 3.75 times query-side speedup over an ASR-cascaded retrieval pipeline, and is more robust to synthetic noise and variations in speaking style.<br>
+  [Paper](https://arxiv.org/abs/2609.18042)
+
 ### Patents
 - **Cross-coupled iterative learning control method for time-varying uncertain batch processes.**<br>
   *Granted invention patent*, 2022.12-2023.02<br>
@@ -72,7 +82,7 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 - <span class="project-heading"><span class="project-heading__title"><strong>Shandong University Research Assistant | Multi-agent Research Collaboration System Based on OpenClaw</strong> <img class="project-logo" src="{{ '/images/山东大学图标.jpg' | relative_url }}" alt="Shandong University" width="353" height="117"></span><em class="project-heading__date">2026.02 - 2026.05</em></span>
   Built Docker-isolated environments for enterprises, research institutes, and faculty users; designed multi-agent task communication mechanisms; connected the full workflow from enterprise demand submission, expert matching, faculty authorization, and result delivery; and used a private expert database to support candidate expert generation, review, and multi-round human-agent collaboration.
 
-- <span class="project-heading"><span class="project-heading__title"><strong>Li Auto Multi-Agent Collaboration Platform | Agent-based Intelligent Business Collaboration System</strong> <img class="project-logo" src="{{ '/images/理想汽车图标.jpg' | relative_url }}" alt="Li Auto" width="319" height="106"></span><em class="project-heading__date">2026.06 - 2026.09</em></span>
+- <span class="project-heading"><span class="project-heading__title"><strong>Li Auto Multi-Agent Collaboration Platform | Agent-based Intelligent Business Collaboration System</strong> <img class="project-logo" src="{{ '/images/理想汽车图标.jpg' | relative_url }}" alt="Li Auto" width="319" height="106"></span><em class="project-heading__date">2026.06 - 2026.12</em></span>
   Connected enterprise data, knowledge bases, and business tools, enabling multiple agents to collaborate on business question answering, data analysis, and automated tasks. Primarily responsible for historical context management and long-term memory optimization in the Agent Harness, improving information completeness and agent stability during long conversations.
 
 <span class='anchor' id='awards'></span>
