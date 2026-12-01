@@ -139,6 +139,12 @@ h1:before, .anchor:before {
     min-width: 0;
 }
 
+.paper-authors {
+    font-family: inherit;
+    font-size: inherit;
+    font-style: normal;
+}
+
 .project-heading__date {
     white-space: nowrap;
     text-align: right;
