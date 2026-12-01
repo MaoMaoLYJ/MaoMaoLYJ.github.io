@@ -143,6 +143,11 @@ h1:before, .anchor:before {
     font-family: inherit;
     font-size: inherit;
     font-style: normal;
+
+    u {
+        text-decoration: underline;
+        text-underline-offset: .12em;
+    }
 }
 
 .project-heading__date {
