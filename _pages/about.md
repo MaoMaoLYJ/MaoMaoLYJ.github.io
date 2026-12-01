@@ -75,7 +75,7 @@ redirect_from:
 
 - **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>
   <span class="paper-meta-highlight"><em>2027 International Conference on Acoustics, Speech, and Signal Processing (<strong>ICASSP</strong>, CCF-B CORE B)</em>, 第一作者</span>, <span class="paper-date">2026.09</span><br>
-  <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Yiwen Liu, Dapeng Li, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
+  <span class="paper-authors"><strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="共同贡献">*</sup>, Yiwen Liu<sup class="equal-contribution" title="共同贡献">*</sup>, Dapeng Li<sup class="equal-contribution" title="共同贡献">*</sup>, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
   **摘要：** 针对传统语音检索中的 ASR 识别错误传播与时延问题，本文提出双路径对话检索框架 DUPAR。该框架通过与文本嵌入对齐的音频编码器直接检索跨轮证据缓存，以音频与转录文本融合的全库检索作为回退，并使用上轮检索结果的邻节点图扩展更新缓存。实验表明，音频编码器可达到接近文本检索的精度，相较 ASR 级联检索实现约 3.75 倍的查询侧加速，并对合成噪声与说话风格变化具有更强的鲁棒性。<br>
   [论文链接](https://arxiv.org/abs/2609.18042)
 

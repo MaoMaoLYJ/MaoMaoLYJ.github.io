@@ -72,7 +72,7 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 
 - **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>
   <span class="paper-meta-highlight"><em>2027 International Conference on Acoustics, Speech, and Signal Processing (<strong>ICASSP</strong>, CCF-B CORE B)</em>, First Author</span>, <span class="paper-date">2026.09</span><br>
-  <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Yiwen Liu, Dapeng Li, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
+  <span class="paper-authors"><strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="Equal contribution">*</sup>, Yiwen Liu<sup class="equal-contribution" title="Equal contribution">*</sup>, Dapeng Li<sup class="equal-contribution" title="Equal contribution">*</sup>, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
   **Abstract:** To address ASR error propagation and latency in conventional speech retrieval, this work proposes DUPAR, a dual-path conversational retrieval framework. An audio encoder aligned with text embeddings directly retrieves evidence from a cross-turn cache, with full-corpus retrieval combining audio and transcribed text as a fallback. The cache is updated through graph-based expansion to neighboring nodes of the previous turn's retrieval results. Experiments show that the audio encoder achieves retrieval accuracy close to text-based retrieval, provides approximately 3.75 times query-side speedup over an ASR-cascaded retrieval pipeline, and is more robust to synthetic noise and variations in speaking style.<br>
   [Paper](https://arxiv.org/abs/2609.18042)
 
