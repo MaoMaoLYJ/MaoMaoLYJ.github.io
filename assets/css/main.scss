@@ -145,9 +145,20 @@ h1:before, .anchor:before {
     font-style: normal;
 
     u {
+        border-bottom: 0;
         text-decoration: underline;
+        text-decoration-style: solid;
+        text-decoration-thickness: 1px;
         text-underline-offset: .12em;
     }
+}
+
+.paper-meta-highlight {
+    color: #b51d2a;
+}
+
+.equal-contribution {
+    font-size: .75em;
 }
 
 .project-heading__date {

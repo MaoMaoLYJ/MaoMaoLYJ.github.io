@@ -28,31 +28,31 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 
 #### Accepted
 
-- **From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL**<br>
-  *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*)*, Co-first Author, 2026.06<br>
-  <span class="paper-authors">Kangze He, <strong><u>Yuanjun Li</u></strong>, Zhihao Chen, Mingchao Zhang, Kun Hu, Dapeng Li, Lingming Zeng, Bin Zhang, Zhiwei Xu, Zhumin Chen</span><br>
-  **Abstract:** To improve inefficient exploration and long-horizon decision-making in reinforcement learning, this work proposes Temporal Skill Reuse. The method mines high-value temporal segments from historical trajectories as macro-action skills and reuses them during training through state matching, guiding policies toward high-reward behavior patterns. Experiments on multi-agent SMAC and single-agent Atari environments show improved exploration efficiency, faster convergence, and stronger performance.
-
 - **QLLM: Do We Really Need a Mixing Network for Credit Assignment in Multi-Agent Reinforcement Learning.**<br>
-  *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*)*, First Author, 2026.03<br>
+  <span class="paper-meta-highlight"><em>2027 Association for the Advancement of Artificial Intelligence (<strong>AAAI</strong>, CCF-A CORE A*)</em>, First Author</span>, <span class="paper-date">2026.03</span><br>
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Zhouyang Jiang, Bin Zhang, Mingchao Zhang, Junhao Zhao, Zhiwei Xu</span><br>
   **Abstract:** To reduce the training burden and limited interpretability of traditional mixing networks in multi-agent reinforcement learning, this work proposes QLLM. It uses an encoder-evaluator LLM architecture to generate nonlinear, training-free credit assignment functions (TFCAF) in a zero-shot manner, directly replacing the credit assignment network in value decomposition algorithms. Experiments on SMAC and GRF show that QLLM reduces learnable parameters, accelerates convergence, improves performance, and provides strong algorithmic compatibility and semantic interpretability.<br>
   [Paper](https://arxiv.org/abs/2504.12961)
 
+- **From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL**<br>
+  <span class="paper-meta-highlight"><em>2027 Association for the Advancement of Artificial Intelligence (<strong>AAAI</strong>, CCF-A CORE A*)</em>, Co-first Author</span>, <span class="paper-date">2026.06</span><br>
+  <span class="paper-authors">Kangze He<sup class="equal-contribution" title="Equal contribution">*</sup>, <strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="Equal contribution">*</sup>, Zhihao Chen, Mingchao Zhang, Kun Hu, Dapeng Li, Lingming Zeng, Bin Zhang, Zhiwei Xu, Zhumin Chen</span><br>
+  **Abstract:** To improve inefficient exploration and long-horizon decision-making in reinforcement learning, this work proposes Temporal Skill Reuse. The method mines high-value temporal segments from historical trajectories as macro-action skills and reuses them during training through state matching, guiding policies toward high-reward behavior patterns. Experiments on multi-agent SMAC and single-agent Atari environments show improved exploration efficiency, faster convergence, and stronger performance.
+
 - **QSIM: Mitigating Overestimation in Multi-Agent Reinforcement Learning via Action Similarity Weighted Q-Learning.**<br>
-  *2026 International Conference on Automated Planning and Scheduling (**ICAPS**, CCF-B CORE A\*)*, First Author, 2025.12<br>
+  <span class="paper-meta-highlight"><em>2026 International Conference on Automated Planning and Scheduling (<strong>ICAPS</strong>, CCF-B CORE A*)</em>, First Author</span>, <span class="paper-date">2025.12</span><br>
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Bin Zhang, Hao Chen, Zhouyang Jiang, Dapeng Li, Zhiwei Xu</span><br>
   **Abstract:** To address Q-value overestimation in multi-agent reinforcement learning, this work proposes QSIM. It constructs a near-greedy joint action space and introduces an action-similarity metric to rebuild the TD target through similarity-weighted aggregation, replacing the max operator in the conventional Bellman optimality equation. Experiments on SMAC, MPE, and other benchmarks show that QSIM is broadly compatible with value decomposition methods, effectively mitigates overestimation, and improves convergence speed and performance.<br>
   [Paper](https://doi.org/10.1609/icaps.v36i1.42882) | [Arxiv](https://arxiv.org/abs/2602.22786)
 
 - **LSTM-GAT networks based on ResNet structure for prediction of complex multivariable systems.**<br>
-  *IEEE 36th Chinese Control and Decision Conference (**CCDC**)*, Fourth Author, 2024.03<br>
+  <span class="paper-meta-highlight"><em>IEEE 36th Chinese Control and Decision Conference (<strong>CCDC</strong>)</em></span>, <span class="paper-role">Fourth Author</span>, <span class="paper-date">2024.03</span><br>
   <span class="paper-authors">Lixin Han, Ziyu Wang, Jiachen Guo, <strong><u>Yuanjun Li</u></strong>, Huarui Luo, Lin Liu</span><br>
   **Abstract:** This work addresses prediction for complex multivariable systems by combining LSTM temporal modeling, GAT-based variable-relation modeling, and a ResNet residual structure. The resulting deep network improves representation ability and stability for multivariable time-series prediction.<br>
   [Paper](https://ieeexplore.ieee.org/document/10587396)
 
 - **Identification of Nonlinear Multi-Input Multi-Output Systems Based on Maximum Likelihood Principle.**<br>
-  *IEEE 2023 China Automation Congress (**CAC**, CAA-A)*, Student First Author, 2023.12<br>
+  <span class="paper-meta-highlight"><em>IEEE 2023 China Automation Congress (<strong>CAC</strong>, CAA-A)</em>, Student First Author</span>, <span class="paper-date">2023.12</span><br>
   <span class="paper-authors">Shijian Dong, <strong><u>Yuanjun Li</u></strong>, Rujin Chen, Yuxiang Ma, Lixin Han, Jun Liu</span><br>
   **Abstract:** This paper studies block-structured modeling for nonlinear-input MIMO industrial systems and proposes a maximum-likelihood parameter identification algorithm with an adaptive forgetting factor. The method decouples nonlinear static parameters and dynamic parameters to support system modeling.<br>
   [Paper](https://ieeexplore.ieee.org/document/10450725)
@@ -60,18 +60,18 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 #### Under Review
 
 - **Do We Still Need Reinforcement Learning When We Can Read the World Model?**<br>
-  *2027 International Conference on Machine Learning (**ICML**)*, Co-first Author, 2026.11<br>
-  <span class="paper-authors">Mingchao Zhang, Miduo Cui, Kangze He, <strong><u>Yuanjun Li</u></strong>, Dapeng Li, Ce Zhang, Chuanchen Luo, Xue Yan, Mingzhe Xing, Zhumin Chen, Hangyu Mao, Bin Zhang, Zhiwei Xu</span><br>
+  <span class="paper-meta-highlight"><em>2027 International Conference on Machine Learning (<strong>ICML</strong>)</em>, Co-first Author</span>, <span class="paper-date">2026.11</span><br>
+  <span class="paper-authors">Mingchao Zhang<sup class="equal-contribution" title="Equal contribution">*</sup>, Miduo Cui<sup class="equal-contribution" title="Equal contribution">*</sup>, Kangze He<sup class="equal-contribution" title="Equal contribution">*</sup>, <strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="Equal contribution">*</sup>, Dapeng Li, Ce Zhang, Chuanchen Luo, Xue Yan, Mingzhe Xing, Zhumin Chen, Hangyu Mao, Bin Zhang, Zhiwei Xu</span><br>
   **Abstract:** This work explores direct policy synthesis from readable world models to reduce the interaction demands of reinforcement learning. LLM-based coding agents inspect environment source code, turn environmental knowledge into executable decision rules, and refine policies with online feedback or offline data without task-specific RL training. Across decision-making benchmarks, the synthesized policies match or surpass conventional RL methods with less experience while providing interpretable decision rules.<br>
   [Arxiv](https://arxiv.org/abs/2611.34656)
 
 - **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
-  *2027 International Conference on Learning Representations (**ICLR**, CCF-A CORE A\*)*, First Author, 2026.09<br>
+  <span class="paper-meta-highlight"><em>2027 International Conference on Learning Representations (<strong>ICLR</strong>, CCF-A CORE A*)</em>, First Author</span>, <span class="paper-date">2026.09</span><br>
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Dapeng Li, Lingming Zeng, Shengtao Zhang, Rong Shen, Mingchao Zhang, Lin Cheng, Yiqun Chen, Xin Xin, Bin Zhang, Zhiwei Xu</span><br>
   **Abstract:** To address role dominance and same-role gradient amplification during reinforcement learning post-training of multi-agent LLM systems, this work proposes ASPECT. It constructs shared, frozen low-rank LoRA bases through task calibration and singular value decomposition, and assigns an independent core matrix to each agent to isolate gradient updates in a parameter-efficient manner. Experiments across models and workflows on mathematics and coding tasks show that ASPECT achieves higher task accuracy with less than 10% of the trainable parameters required by conventional LoRA allocation.
 
 - **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>
-  *2027 International Conference on Acoustics, Speech, and Signal Processing (**ICASSP**, CCF-B CORE B)*, First Author, 2026.09<br>
+  <span class="paper-meta-highlight"><em>2027 International Conference on Acoustics, Speech, and Signal Processing (<strong>ICASSP</strong>, CCF-B CORE B)</em>, First Author</span>, <span class="paper-date">2026.09</span><br>
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Yiwen Liu, Dapeng Li, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
   **Abstract:** To address ASR error propagation and latency in conventional speech retrieval, this work proposes DUPAR, a dual-path conversational retrieval framework. An audio encoder aligned with text embeddings directly retrieves evidence from a cross-turn cache, with full-corpus retrieval combining audio and transcribed text as a fallback. The cache is updated through graph-based expansion to neighboring nodes of the previous turn's retrieval results. Experiments show that the audio encoder achieves retrieval accuracy close to text-based retrieval, provides approximately 3.75 times query-side speedup over an ASR-cascaded retrieval pipeline, and is more robust to synthetic noise and variations in speaking style.<br>
   [Paper](https://arxiv.org/abs/2609.18042)
