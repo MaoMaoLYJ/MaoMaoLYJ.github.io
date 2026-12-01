@@ -57,7 +57,7 @@ redirect_from:
 - **Identification of Nonlinear Multi-Input Multi-Output Systems Based on Maximum Likelihood Principle.**<br>
   <span class="paper-meta-highlight"><em>IEEE 2023 China Automation Congress (<strong>CAC</strong>, CAA-A)</em>, 学生一作</span>, <span class="paper-date">2023.12</span><br>
   <span class="paper-authors">Shijian Dong, <strong><u>Yuanjun Li</u></strong>, Rujin Chen, Yuxiang Ma, Lixin Han, Jun Liu</span><br>
-  **摘要：** 针对非线性输入的 MIMO 工业系统块结构建模问题，本文提出一种引入自适应遗忘因子的最大似然参数辨识算法，实现了非线性静态与动态参数解耦及系统建模。<br>
+  **摘要：** 针对具有非线性输入的多输入多输出（MIMO）工业系统，本文提出引入自适应遗忘因子的最大似然参数辨识算法。该方法采用块结构描述系统的非线性静态环节与动态环节，实现两类参数的解耦辨识，并据此建立系统模型，为刻画复杂工业过程的输入输出关系提供建模基础。<br>
   [论文链接](https://ieeexplore.ieee.org/document/10450725)
 
 #### 在投

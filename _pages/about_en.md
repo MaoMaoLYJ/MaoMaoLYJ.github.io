@@ -54,7 +54,7 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 - **Identification of Nonlinear Multi-Input Multi-Output Systems Based on Maximum Likelihood Principle.**<br>
   <span class="paper-meta-highlight"><em>IEEE 2023 China Automation Congress (<strong>CAC</strong>, CAA-A)</em>, Student First Author</span>, <span class="paper-date">2023.12</span><br>
   <span class="paper-authors">Shijian Dong, <strong><u>Yuanjun Li</u></strong>, Rujin Chen, Yuxiang Ma, Lixin Han, Jun Liu</span><br>
-  **Abstract:** This paper studies block-structured modeling for nonlinear-input MIMO industrial systems and proposes a maximum-likelihood parameter identification algorithm with an adaptive forgetting factor. The method decouples nonlinear static parameters and dynamic parameters to support system modeling.<br>
+  **Abstract:** This paper proposes maximum-likelihood parameter identification with an adaptive forgetting factor for industrial multi-input multi-output (MIMO) systems with nonlinear inputs. A block-structured model separates static nonlinear and dynamic components, enabling their parameters to be identified separately and combined to describe the input-output relationships of complex industrial processes.<br>
   [Paper](https://ieeexplore.ieee.org/document/10450725)
 
 #### Under Review
