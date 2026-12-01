@@ -30,6 +30,7 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 
 - **From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL**<br>
   *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*)*, Co-first Author, 2026.06<br>
+  <span class="paper-authors">Kangze He, <strong><u>Yuanjun Li</u></strong>, Zhihao Chen, Mingchao Zhang, Kun Hu, Dapeng Li, Lingming Zeng, Bin Zhang, Zhiwei Xu, Zhumin Chen</span><br>
   **Abstract:** To improve inefficient exploration and long-horizon decision-making in reinforcement learning, this work proposes Temporal Skill Reuse. The method mines high-value temporal segments from historical trajectories as macro-action skills and reuses them during training through state matching, guiding policies toward high-reward behavior patterns. Experiments on multi-agent SMAC and single-agent Atari environments show improved exploration efficiency, faster convergence, and stronger performance.
 
 - **QLLM: Do We Really Need a Mixing Network for Credit Assignment in Multi-Agent Reinforcement Learning.**<br>
@@ -45,7 +46,7 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
   [Paper](https://doi.org/10.1609/icaps.v36i1.42882) | [Arxiv](https://arxiv.org/abs/2602.22786)
 
 - **LSTM-GAT networks based on ResNet structure for prediction of complex multivariable systems.**<br>
-  *IEEE 36th Chinese Control and Decision Conference (**CCDC**)*, 2024.03<br>
+  *IEEE 36th Chinese Control and Decision Conference (**CCDC**)*, Fourth Author, 2024.03<br>
   <span class="paper-authors">Lixin Han, Ziyu Wang, Jiachen Guo, <strong><u>Yuanjun Li</u></strong>, Huarui Luo, Lin Liu</span><br>
   **Abstract:** This work addresses prediction for complex multivariable systems by combining LSTM temporal modeling, GAT-based variable-relation modeling, and a ResNet residual structure. The resulting deep network improves representation ability and stability for multivariable time-series prediction.<br>
   [Paper](https://ieeexplore.ieee.org/document/10587396)
@@ -66,6 +67,7 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 
 - **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
   *2027 International Conference on Learning Representations (**ICLR**, CCF-A CORE A\*)*, First Author, 2026.09<br>
+  <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Dapeng Li, Lingming Zeng, Shengtao Zhang, Rong Shen, Mingchao Zhang, Lin Cheng, Yiqun Chen, Xin Xin, Bin Zhang, Zhiwei Xu</span><br>
   **Abstract:** To address role dominance and same-role gradient amplification during reinforcement learning post-training of multi-agent LLM systems, this work proposes ASPECT. It constructs shared, frozen low-rank LoRA bases through task calibration and singular value decomposition, and assigns an independent core matrix to each agent to isolate gradient updates in a parameter-efficient manner. Experiments across models and workflows on mathematics and coding tasks show that ASPECT achieves higher task accuracy with less than 10% of the trainable parameters required by conventional LoRA allocation.
 
 - **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>

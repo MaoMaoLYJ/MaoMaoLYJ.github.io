@@ -33,6 +33,7 @@ redirect_from:
 
 - **From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL**<br>
   *2027 Association for the Advancement of Artificial Intelligence (**AAAI**, CCF-A CORE A\*)*, 共同一作, 2026.06<br>
+  <span class="paper-authors">Kangze He, <strong><u>Yuanjun Li</u></strong>, Zhihao Chen, Mingchao Zhang, Kun Hu, Dapeng Li, Lingming Zeng, Bin Zhang, Zhiwei Xu, Zhumin Chen</span><br>
   **摘要：** 针对强化学习中的低效探索与长时序决策问题，本文提出 Temporal Skill Reuse 框架。该方法从历史轨迹中挖掘高价值时序片段作为宏动作技能，并基于状态匹配在训练过程中进行复用，以引导策略向高回报行为模式学习。在多智能体环境 SMAC 与单智能体环境 Atari 上的实验表明，该方法可提升探索效率、加速收敛并改善性能。
 
 - **QLLM: Do We Really Need a Mixing Network for Credit Assignment in Multi-Agent Reinforcement Learning.**<br>
@@ -48,7 +49,7 @@ redirect_from:
   [论文链接](https://doi.org/10.1609/icaps.v36i1.42882) | [Arxiv链接](https://arxiv.org/abs/2602.22786)
 
 - **LSTM-GAT networks based on ResNet structure for prediction of complex multivariable systems.**<br>
-  *IEEE 36th Chinese Control and Decision Conference (**CCDC**)*, 2024.03<br>
+  *IEEE 36th Chinese Control and Decision Conference (**CCDC**)*, 第四作者, 2024.03<br>
   <span class="paper-authors">Lixin Han, Ziyu Wang, Jiachen Guo, <strong><u>Yuanjun Li</u></strong>, Huarui Luo, Lin Liu</span><br>
   **摘要：** 针对复杂多变量系统预测问题，本文结合 LSTM 的时序建模能力、GAT 的变量关联建模能力与 ResNet 的残差结构，构建面向复杂系统动态预测的深度网络模型，以提升多变量时序预测的表达能力和稳定性。<br>
   [论文链接](https://ieeexplore.ieee.org/document/10587396)
@@ -69,6 +70,7 @@ redirect_from:
 
 - **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
   *2027 International Conference on Learning Representations (**ICLR**, CCF-A CORE A\*)*, 第一作者, 2026.09<br>
+  <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Dapeng Li, Lingming Zeng, Shengtao Zhang, Rong Shen, Mingchao Zhang, Lin Cheng, Yiqun Chen, Xin Xin, Bin Zhang, Zhiwei Xu</span><br>
   **摘要：** 针对大语言模型多智能体系统的强化学习后训练中的角色主导和同角色梯度放大问题，本文提出 ASPECT 框架。该框架通过任务校准与奇异值分解构建共享冻结的 LoRA 低秩基，并为各智能体分配独立核心矩阵，实现参数高效的梯度更新隔离。通过数学与代码任务的跨模型、跨工作流实验表明，ASPECT 仅需传统 LoRA 分配方式不足 10% 的可训练参数，即可取得更高的任务准确率。
 
 - **DUPAR: Dual-Path Conversational Retrieval via Speech Retriever with Cross-Turn Evidence Caching**<br>
