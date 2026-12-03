@@ -59,12 +59,6 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
 
 #### Under Review
 
-- **Do We Still Need Reinforcement Learning When We Can Read the World Model?**<br>
-  <span class="paper-meta-highlight"><em>2027 International Conference on Machine Learning (<strong>ICML</strong>)</em>, Co-first Author</span>, <span class="paper-date">2026.11</span><br>
-  <span class="paper-authors">Mingchao Zhang<sup class="equal-contribution" title="Equal contribution">*</sup>, Miduo Cui<sup class="equal-contribution" title="Equal contribution">*</sup>, Kangze He<sup class="equal-contribution" title="Equal contribution">*</sup>, <strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="Equal contribution">*</sup>, Dapeng Li, Ce Zhang, Chuanchen Luo, Xue Yan, Mingzhe Xing, Zhumin Chen, Hangyu Mao, Bin Zhang, Zhiwei Xu</span><br>
-  **Abstract:** This work explores direct policy synthesis from readable world models to reduce the interaction demands of reinforcement learning. LLM-based coding agents inspect environment source code, turn environmental knowledge into executable decision rules, and refine policies with online feedback or offline data without task-specific RL training. Across decision-making benchmarks, the synthesized policies match or surpass conventional RL methods with less experience while providing interpretable decision rules.<br>
-  [Arxiv](https://arxiv.org/abs/2611.34656)
-
 - **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
   <span class="paper-meta-highlight"><em>2027 International Conference on Learning Representations (<strong>ICLR</strong>, CCF-A CORE A*)</em>, First Author</span>, <span class="paper-date">2026.09</span><br>
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Dapeng Li, Lingming Zeng, Shengtao Zhang, Rong Shen, Mingchao Zhang, Lin Cheng, Yiqun Chen, Xin Xin, Bin Zhang, Zhiwei Xu</span><br>
@@ -75,6 +69,14 @@ I am Yuanjun Li, a master's student in Computer Science and Technology at the Sc
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="Equal contribution">*</sup>, Yiwen Liu<sup class="equal-contribution" title="Equal contribution">*</sup>, Dapeng Li<sup class="equal-contribution" title="Equal contribution">*</sup>, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
   **Abstract:** To address ASR error propagation and latency in conventional speech retrieval, this work proposes DUPAR, a dual-path conversational retrieval framework. An audio encoder aligned with text embeddings directly retrieves evidence from a cross-turn cache, with full-corpus retrieval combining audio and transcribed text as a fallback. The cache is updated through graph-based expansion to neighboring nodes of the previous turn's retrieval results. Experiments show that the audio encoder achieves retrieval accuracy close to text-based retrieval, provides approximately 3.75 times query-side speedup over an ASR-cascaded retrieval pipeline, and is more robust to synthetic noise and variations in speaking style.<br>
   [Paper](https://arxiv.org/abs/2609.18042)
+
+#### Preprints
+
+- **Do We Still Need Reinforcement Learning When We Can Read the World Model?**<br>
+  <span class="paper-preprint">Arxiv</span>, Co-first Author, <span class="paper-date">2026.11</span><br>
+  <span class="paper-authors">Mingchao Zhang<sup class="equal-contribution" title="Equal contribution">*</sup>, Miduo Cui<sup class="equal-contribution" title="Equal contribution">*</sup>, Kangze He<sup class="equal-contribution" title="Equal contribution">*</sup>, <strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="Equal contribution">*</sup>, Dapeng Li, Ce Zhang, Chuanchen Luo, Xue Yan, Mingzhe Xing, Zhumin Chen, Hangyu Mao, Bin Zhang, Zhiwei Xu</span><br>
+  **Abstract:** This work explores direct policy synthesis from readable world models to reduce the interaction demands of reinforcement learning. LLM-based coding agents inspect environment source code, turn environmental knowledge into executable decision rules, and refine policies with online feedback or offline data without task-specific RL training. Across decision-making benchmarks, the synthesized policies match or surpass conventional RL methods with less experience while providing interpretable decision rules.<br>
+  [Arxiv](https://arxiv.org/abs/2611.34656)
 
 ### Patents
 - **Cross-coupled iterative learning control method for time-varying uncertain batch processes.**<br>

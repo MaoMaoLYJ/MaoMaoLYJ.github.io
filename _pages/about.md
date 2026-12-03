@@ -62,12 +62,6 @@ redirect_from:
 
 #### 在投
 
-- **Do We Still Need Reinforcement Learning When We Can Read the World Model?**<br>
-  <span class="paper-meta-highlight"><em>2027 International Conference on Machine Learning (<strong>ICML</strong>)</em>, 共同一作</span>, <span class="paper-date">2026.11</span><br>
-  <span class="paper-authors">Mingchao Zhang<sup class="equal-contribution" title="共同贡献">*</sup>, Miduo Cui<sup class="equal-contribution" title="共同贡献">*</sup>, Kangze He<sup class="equal-contribution" title="共同贡献">*</sup>, <strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="共同贡献">*</sup>, Dapeng Li, Ce Zhang, Chuanchen Luo, Xue Yan, Mingzhe Xing, Zhumin Chen, Hangyu Mao, Bin Zhang, Zhiwei Xu</span><br>
-  **摘要：** 针对强化学习依赖大量交互经验的问题，本文探索基于可读世界模型的直接策略合成范式。LLM 编程智能体通过读取环境源代码，将环境知识转化为可执行决策规则，并利用在线反馈或离线数据迭代优化策略，无需任务专用的强化学习训练。多个决策基准上的实验表明，该方法以更少经验达到或超过传统强化学习方法的性能，同时产生可解释的决策规则。<br>
-  [Arxiv链接](https://arxiv.org/abs/2611.34656)
-
 - **ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows**<br>
   <span class="paper-meta-highlight"><em>2027 International Conference on Learning Representations (<strong>ICLR</strong>, CCF-A CORE A*)</em>, 第一作者</span>, <span class="paper-date">2026.09</span><br>
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong>, Dapeng Li, Lingming Zeng, Shengtao Zhang, Rong Shen, Mingchao Zhang, Lin Cheng, Yiqun Chen, Xin Xin, Bin Zhang, Zhiwei Xu</span><br>
@@ -78,6 +72,14 @@ redirect_from:
   <span class="paper-authors"><strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="共同贡献">*</sup>, Yiwen Liu<sup class="equal-contribution" title="共同贡献">*</sup>, Dapeng Li<sup class="equal-contribution" title="共同贡献">*</sup>, Zhiwei Xu, Bin Zhang, Shengtao Zhang, Rong Shen</span><br>
   **摘要：** 针对传统语音检索中的 ASR 识别错误传播与时延问题，本文提出双路径对话检索框架 DUPAR。该框架通过与文本嵌入对齐的音频编码器直接检索跨轮证据缓存，以音频与转录文本融合的全库检索作为回退，并使用上轮检索结果的邻节点图扩展更新缓存。实验表明，音频编码器可达到接近文本检索的精度，相较 ASR 级联检索实现约 3.75 倍的查询侧加速，并对合成噪声与说话风格变化具有更强的鲁棒性。<br>
   [论文链接](https://arxiv.org/abs/2609.18042)
+
+#### 预印本
+
+- **Do We Still Need Reinforcement Learning When We Can Read the World Model?**<br>
+  <span class="paper-preprint">Arxiv</span>, 共同一作, <span class="paper-date">2026.11</span><br>
+  <span class="paper-authors">Mingchao Zhang<sup class="equal-contribution" title="共同贡献">*</sup>, Miduo Cui<sup class="equal-contribution" title="共同贡献">*</sup>, Kangze He<sup class="equal-contribution" title="共同贡献">*</sup>, <strong><u>Yuanjun Li</u></strong><sup class="equal-contribution" title="共同贡献">*</sup>, Dapeng Li, Ce Zhang, Chuanchen Luo, Xue Yan, Mingzhe Xing, Zhumin Chen, Hangyu Mao, Bin Zhang, Zhiwei Xu</span><br>
+  **摘要：** 针对强化学习依赖大量交互经验的问题，本文探索基于可读世界模型的直接策略合成范式。LLM 编程智能体通过读取环境源代码，将环境知识转化为可执行决策规则，并利用在线反馈或离线数据迭代优化策略，无需任务专用的强化学习训练。多个决策基准上的实验表明，该方法以更少经验达到或超过传统强化学习方法的性能，同时产生可解释的决策规则。<br>
+  [Arxiv链接](https://arxiv.org/abs/2611.34656)
 
 ### 专利
 - **针对时变不确定性间歇过程的交叉耦合迭代学习控制方法**<br>
